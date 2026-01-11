@@ -1,0 +1,9 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore VS Code settings
+.vscode/
+
+# Optional: Ignore the dataset if it is larger than 100MB
+# data/data_mmda_traffic_spatial.csv
